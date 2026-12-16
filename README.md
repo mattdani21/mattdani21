@@ -1,15 +1,14 @@
-# Matt Daniell
+# Matt
 
 Actuarial systems and applied AI at **Sanlam**. I build agentic tooling, small language models, and
-research infrastructure for regulated finance — the kind of software that has to survive an audit,
-not just a demo.
+research infrastructure for regulated financial service.
 
-MSc Big Data · Cape Town / Seoul
+MSc Big Data · Cape Town 
 
 ## What I work on
 
 - **Agentic AI** — autonomous research loops, persistent coding agents, browser-agent safety audits
-- **Small language models for BFSI** — domain models that don't send regulated data offshore
+- **Small language models** — domain models that don't send regulated data offshore
 - **LLM systems research** — KV-cache compression, neuromorphic/photonic compute
 - **Education** — the math behind modern ML, taught as open Colab workbooks
 
